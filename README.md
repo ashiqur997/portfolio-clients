@@ -4,16 +4,14 @@ A collection of custom-designed and developed portfolio websites.
 
 ## Client Projects
 
-### 01. Anik
+### Client Anik Abedin
 - 🌐 [Live Website](https://anikabedin-portfolio.vercel.app/)
 - 📁 [Project Files](./anik/)
 
-### 02. Imtiaz
+### Client Imtiaz Hasan
 - 🌐 [Live Website](https://mohammad-imtiaz-hasan.vercel.app/)
 - 📁 [Project Files](./imtiaz/)
 
 ---
 
-**Designed & Developed by Ashiqur**
 
-Built with HTML, CSS and JavaScript. Deployed with Vercel.
